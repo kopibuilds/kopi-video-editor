@@ -109,7 +109,12 @@ separate. Use **Move text** or position controls to reposition text.
 
 The editor embeds its images and runs offline in a normal browser or a compatible
 Codex browser panel. It has no external dependencies or network calls. Send the
-HTML to another team member to share the design. Browser storage is best effort
+HTML to another team member to share the design. After editing, click **Save edited
+HTML** to download a self-contained HTML with the current text, embedded photos
+and crop settings. Send that downloaded file; the original HTML on disk is not
+overwritten. Saved copies open with these edits as their starting design and
+remain editable, including PNG export. In a multi-design editor, this saves the
+selected design as its own HTML. Browser storage is best effort
 and local to that browser: use **Save project** for a portable JSON containing the
 selected design's text, images and crop settings, then **Open project** in the same
 design's editor to restore it. Multi-design HTML offers a design selector; each
